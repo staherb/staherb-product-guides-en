@@ -4,6 +4,8 @@
 
 站点首页：https://staherb.github.io/staherb-product-guides-en/
 
+整站内容导出（公司概况、253 个产品、78 篇新闻，自带搜索）：[Staherb English Website Export](en/website-export/) · `en/website-export/`
+
 ## English (`en/`)
 
 | 页面 | 独立网址目录 |
