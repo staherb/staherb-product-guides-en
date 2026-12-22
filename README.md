@@ -4,6 +4,8 @@
 
 站点首页：https://staherb.github.io/staherb-product-guides-en/
 
+10 语产品目录（英 / 中 / 俄 / 西 / 葡 / 韩 / 日 / 法 / 德 / 阿 RTL；产品名与成分名双语对照，含公司介绍、联系方式，每语附 PDF 下载）：[Multilingual Product List](product-list-i18n/) · `product-list-i18n/`
+
 新公司官网（企业官网风格，含 Logo、公司介绍；253 产品 + 78 新闻，每条介绍附联系方式与网站导航）：[Staherb Corporate Website](en/company-site/) · `en/company-site/`
 
 整站内容导出（原设计，公司概况、253 个产品、78 篇新闻，自带搜索）：[Staherb English Website Export](en/website-export/) · `en/website-export/`
